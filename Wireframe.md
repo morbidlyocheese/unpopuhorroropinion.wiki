@@ -1,5 +1,13 @@
-Wireframe:
+Wireframes:
 ---
-Color palette:
-![color palette](https://github.com/djangothesolarboy/unpopuhorroropinion/tree/master/readme-resources/unpop-palette.png)
+Landing Page:  
+![landing page](./landingpage-wireframe.png)  
 
+Home/Main Page:  
+![main page](./mainpage-wireframe.png)  
+
+Collection Page:  
+![collection page](./collectionpage-wireframe.png)  
+
+Movie Page:  
+![movie page](./moviepage-wireframe.png)

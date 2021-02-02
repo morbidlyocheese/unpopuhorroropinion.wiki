@@ -8,3 +8,5 @@ Planned Technologies:
 - Movie API
 - Postgres
 - Sequelize
+- Node.js
+- TMDB API
